@@ -57,7 +57,7 @@ Referencias a docs/product/overview.md. Este archivo no tiene una lista propia.
 
 | Creencia | Instrumento | Decisión que desbloquea | Para cuándo |
 |---|---|---|---|
-| 1. Más de 3 h por semana y es lo que más quiere quitarse de encima | Encuesta corta para reclutar y contar (cuántos alumnos, planilla o app, cuánto cobran), y después entrevistas con registro de tiempo por audio de WhatsApp a 5–8 trainers | Seguir con la oportunidad o abandonarla antes de gastar en un piloto | 2027-01-03 |
+| 1. Más de 3 h por semana y es lo que más quiere quitarse de encima | Encuesta corta para reclutar y contar (cuántos alumnos, planilla o app, cuánto cobran, cuántos mensajes de alumnos sobre la rutina reciben por semana), y después entrevistas a 5–8 trainers: primero ordenan sus tareas sin nombrar las rutinas, y durante 1–2 semanas mandan un audio de WhatsApp al final del día con el tiempo dedicado a rutinas y la cantidad de consultas de alumnos sobre la rutina que recibieron | Seguir con la oportunidad o abandonarla antes de gastar en un piloto. El conteo de consultas da una segunda medida del dolor, además del tiempo | 2027-01-03 |
 | 2. Dejaría la planilla | Las mismas entrevistas: si conocen o probaron Clubbi, Rutina.ar o ProfeFit, y por qué no las adoptaron o las dejaron | Si cualquier solución tiene que traer las planillas existentes o cargarlas por el trainer | 2027-01-03 |
 | 3. Paga al menos el valor de una clase | Piloto con pago real por Mercado Pago (ya hay investigación secundaria: el mercado cobra ARS 25.000–45.000) | Precio y si el negocio cierra | A definir si la creencia 1 se sostiene |
 | 4. Sigue pagando al tercer mes | Piloto, mes 3 | Seguir invirtiendo | A definir si la creencia 1 se sostiene |
