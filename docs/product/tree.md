@@ -1,5 +1,5 @@
 # RutinApp — árbol de producto
-generated: 2026-12-06 11:25 · rebuilt from the files, never edited by hand
+generated: 2026-12-09 09:33 · rebuilt from the files, never edited by hand
 
 **Outcome:** not stated
 
