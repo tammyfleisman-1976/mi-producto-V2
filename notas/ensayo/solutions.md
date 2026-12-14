@@ -3,6 +3,7 @@ created: 2026-12-10 22:13
 opportunity: rutinas-a-mano
 status: chosen
 chosen: conversor-planillas
+tests: notas/ensayo/solution-tests.md
 ---
 
 # Soluciones para: el trainer rehace y reenvía las rutinas a mano
@@ -58,7 +59,7 @@ Límite: A2 no baja el tiempo de armar. Si el registro de tiempo muestra que las
 
 ## A probar
 
-- A2: "Convierte al menos 8 de cada 10 planillas reales del segmento sin que el trainer reacomode nada". Es la que la mata: si el trainer tiene que reacomodar su planilla, A2 vuelve a tener el problema de la carga inicial que hizo abandonar todas las herramientas anteriores. Se diseña en /design-solution-tests.
+- A2: "Convierte al menos 8 de cada 10 planillas reales del segmento sin que el trainer reacomode nada". Es la que la mata: si el trainer tiene que reacomodar su planilla, A2 vuelve a tener el problema de la carga inicial que hizo abandonar todas las herramientas anteriores. Diseñada en `notas/ensayo/solution-tests.md` (T1 factibilidad, T2 valor, T3 viabilidad).
 
 ## Propuesta de valor: A2, convertidor de planillas
 
