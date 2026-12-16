@@ -81,6 +81,18 @@ Criterios de aceptación:
 
 Trazabilidad: T1 ensayo (P06 perdió una aclaración que estaba en un color; P07 y P10 no se pudieron leer); regla revisada de T1.
 
+### Sumar alumnos por su cuenta
+Como Lucía Benítez, quiero sumar alumnos, cambiar sus días y pausar envíos yo sola, sin pedirle ayuda a nadie, para dejar de mandar links y capturas a todos mis alumnos que entrenan solos.
+
+Criterios de aceptación:
+- [ ] Desde el celular, Lucía suma un alumno indicando su número de WhatsApp, sus días de entrenamiento y dónde está su rutina en la planilla, sin contactar al equipo.
+- [ ] Antes del primer envío a un alumno nuevo, Lucía recibe la vista previa de su rutina del día.
+- [ ] El alumno recibe primero un mensaje para aceptar los envíos, y no se le manda ninguna rutina hasta que acepta.
+- [ ] Lucía cambia los días de un alumno o pausa sus envíos, y el próximo envío respeta el cambio.
+- [ ] Caso borde: si el alumno nuevo todavía no tiene rutina en la planilla, no se le envía nada y Lucía recibe un aviso.
+
+Trazabilidad: restricción del brief (el trainer tiene que poder usarla después de una única sesión de acompañamiento, y la usa desde el celular entre clase y clase); insight 4 (la carga inicial hizo abandonar a todos los que probaron una herramienta); persona Lucía Benítez (aprender una herramienta nueva le resulta una carga). Ninguna entrevista muestra este paso: el recorrido es un supuesto, y lo prueba el Nivel 3 del plan de exposición.
+
 ## Hipótesis
 
 Creemos que los trainers independientes cuyos alumnos entrenan sin ellos van a dejar de mandar links, capturas y PDF, y van a seguir actualizando solo su planilla, porque el convertidor lee lo que ya tienen sin pedirles cargar nada de nuevo y el alumno recibe la rutina vigente del día en el chat que ya usa.
