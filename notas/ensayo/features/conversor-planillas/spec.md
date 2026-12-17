@@ -91,7 +91,7 @@ Criterios de aceptación:
 - [ ] Lucía cambia los días de un alumno o pausa sus envíos, y el próximo envío respeta el cambio.
 - [ ] Caso borde: si el alumno nuevo todavía no tiene rutina en la planilla, no se le envía nada y Lucía recibe un aviso.
 
-Trazabilidad: restricción del brief (el trainer tiene que poder usarla después de una única sesión de acompañamiento, y la usa desde el celular entre clase y clase); insight 4 (la carga inicial hizo abandonar a todos los que probaron una herramienta); persona Lucía Benítez (aprender una herramienta nueva le resulta una carga). Ninguna entrevista muestra este paso: el recorrido es un supuesto, y lo prueba el Nivel 3 del plan de exposición.
+Trazabilidad: restricción del brief (el trainer tiene que poder usarla después de una única sesión de acompañamiento, y la usa desde el celular entre clase y clase); insight 4 (la carga inicial hizo abandonar a todos los que probaron una herramienta); persona Lucía Benítez (aprender una herramienta nueva le resulta una carga). Ninguna entrevista muestra este paso: el recorrido es un supuesto. El Nivel 3 del plan de exposición prueba la parte de sumar alumnos sin ayuda; cambiar días y pausar envíos se revelan en ese nivel pero ningún criterio los mide todavía.
 
 ## Hipótesis
 
@@ -116,7 +116,7 @@ Métricas: `notas/ensayo/features/conversor-planillas/metrics.md`
 - T3, cobrar el primer mes — not run · [feature: conversor-planillas] [viability] el trainer paga aunque su contenido siga en la planilla.
 - riskiest belief not tested (declared): la factibilidad de T1 con planillas reales. El ensayo solo sirvió para revisar la regla de decisión.
 
-Esta spec mantiene lo que diseñaron las pruebas: el trainer no toca la planilla, nadie toca el contenido, la rutina del día llega como imagen por WhatsApp y el segmento son trainers con alumnos que entrenan sin ellos. La historia "Avisar en vez de mandar algo equivocado" agrega que el trainer puede responder el aviso; eso corresponde a la versión `change` de la regla de T1 y no está cubierto por ninguna prueba.
+Esta spec mantiene lo que diseñaron las pruebas: el trainer no toca la planilla, nadie toca el contenido, la rutina del día llega como imagen por WhatsApp y el segmento son trainers con alumnos que entrenan sin ellos. La historia "Avisar en vez de mandar algo equivocado" agrega que el trainer puede responder el aviso; eso corresponde a la versión `change` de la regla de T1 y no está cubierto por ninguna prueba. Quedan dos creencias abiertas distintas: que el aviso evita el envío equivocado y que atenderlo no le suma carga al trainer (ver Creencias).
 
 Métricas: `notas/ensayo/features/conversor-planillas/metrics.md`
 
@@ -135,6 +135,8 @@ Propuestas, sin registrar (ensayo):
 - [feature: conversor-planillas] [viability] El trainer paga por el convertidor aunque su contenido siga en la planilla.
 
 Nuevas, surgidas al escribir la spec (propuestas, sin registrar):
-- [feature: conversor-planillas] [usability] El trainer responde los avisos del convertidor sin que eso se vuelva una carga: recibe menos de 2 por semana por cada 10 alumnos.
+- [feature: conversor-planillas] [value] El aviso evita el envío equivocado: cuando el convertidor no puede leer algo, el alumno no recibe una rutina con un dato mal, y lo que sale después de la respuesta del trainer es correcto. Se lee en el Nivel 2, cuando la respuesta destraba el envío.
+- [feature: conversor-planillas] [usability] Atender los avisos no se vuelve una carga para el trainer: recibe menos de 2 por semana por cada 10 alumnos y los responde antes de la hora de envío.
+  - Señales del ensayo del Nivel 1 (synthetic, rehearsal; no prueban la creencia): en `reviews/2026-12-16-2200-metrics.md`, 3 de 5 trainers superan el umbral (Sofía 2,9, Natalia 2,7 y Diego 3,3 avisos cada 10 alumnos, este último con la semana incompleta; Carolina 0,6 y Marcelo 1,1). En `reviews/2026-12-16-2224-feedback.md`, el tema "los avisos no dicen qué falta ni de qué alumno" (16 entradas, en aumento desde el 10/12, severidad alta) muestra avisos que el trainer no puede responder.
 - [feature: conversor-planillas] [feasibility] Enviar la rutina del día por la plataforma de WhatsApp de Meta cuesta menos de lo que paga el trainer por mes y entra en el límite de 250 contactos por día sin verificar el negocio.
 - [feature: conversor-planillas] [viability] Leer y enviar rutinas con datos de salud cumple la Ley 25.326 con el consentimiento del alumno. — owner: legal

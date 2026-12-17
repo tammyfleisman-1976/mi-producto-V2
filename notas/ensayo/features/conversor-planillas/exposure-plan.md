@@ -24,7 +24,7 @@ Ningún nivel se abre hasta que T1 (`notas/ensayo/solution-tests.md`) se corra c
 - **Creencia:** el trainer reconoce su rutina en la imagen del día y la daría por buena para mandar sin cambiar nada de su planilla.
 - **Audiencia:** 4 a 5 trainers del segmento cuyos alumnos entrenan sin ellos (online, turnos rotativos, en su casa), reclutados entre los entrevistados de la creencia 1, con una sola sesión de acompañamiento para conectar la planilla.
 - **Duración:** 1 semana.
-- **Validación:** **Avanzar si:** en al menos 4 de 5 trainers, el trainer marca como "la mandaría así" 8 o más de cada 10 rutinas del día, y no encuentra ningún dato equivocado que no haya venido con aviso. **Frenar si:** 2 o más trainers encuentran un dato equivocado sin aviso, o la mayoría tiene que cambiar su planilla para que la conversión salga bien.
+- **Validación:** **Avanzar si:** en al menos 4 de 5 trainers, el trainer marca como "la mandaría así" 8 o más de cada 10 rutinas del día, y no encuentra ningún dato equivocado que no haya venido con aviso. **Frenar si:** 2 o más trainers encuentran un dato equivocado sin aviso, o la mayoría tiene que cambiar su planilla para que la conversión salga bien. **Mantener si:** 1 solo trainer encuentra un dato equivocado sin aviso. El nivel sigue abierto solo para el trainer, sin envío al alumno, mientras se investiga y corrige ese fallo; se vuelve a evaluar con una semana más. Un error en silencio alcanza para seguir probando con supervisión, pero no para justificar que la rutina le llegue a los alumnos.
 
 ## Nivel 2 — La rutina del día le llega al alumno
 
@@ -41,6 +41,7 @@ Ningún nivel se abre hasta que T1 (`notas/ensayo/solution-tests.md`) se corra c
 - **Audiencia:** los trainers que pasaron el Nivel 2, más 3 a 5 trainers nuevos del mismo segmento que entran con una única sesión de acompañamiento.
 - **Duración:** 3 semanas.
 - **Validación:** **Avanzar si:** al menos 3 de cada 5 trainers suman sin ayuda el 50% o más de sus alumnos que entrenan solos, y en la tercera semana no mandaron ningún link, captura ni PDF de rutina a esos alumnos (preguntando al trainer y a una muestra de alumnos). **Frenar si:** la mayoría se queda en los alumnos que cargó el equipo, o vuelve a mandar capturas además del envío automático.
+- **Alcance de lo que prueba:** el criterio mide el alta de alumnos sin ayuda y el abandono de los envíos manuales. Pasar el nivel respalda eso, pero todavía no que el trainer maneje solo todo el flujo: cambiar días, pausar envíos y responder avisos quedan visibles pero sin criterio propio, y se observan sin decidir con ellos.
 
 ## Mecanismo de exposición
 
