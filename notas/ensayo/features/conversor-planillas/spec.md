@@ -110,12 +110,15 @@ Explorado en: `notas/ensayo/solutions.md`
 ## Probado antes de la spec
 
 Probado en: `notas/ensayo/solution-tests.md`
+Métricas: `notas/ensayo/features/conversor-planillas/metrics.md`
 - T1, leer 10 planillas sin tocarlas — inconclusive (synthetic, rehearsal, n=10 planillas inventadas, 0 reales; 7 de 10 bien, 1 error en silencio, 2 avisos) · [feature: conversor-planillas] [feasibility] el convertidor lee sin reacomodar al menos 8 de cada 10 planillas reales.
 - T2, la rutina del día por WhatsApp hecha a mano — not run · [feature: conversor-planillas] [value] el alumno deja de seguir versiones viejas y bajan las dudas.
 - T3, cobrar el primer mes — not run · [feature: conversor-planillas] [viability] el trainer paga aunque su contenido siga en la planilla.
 - riskiest belief not tested (declared): la factibilidad de T1 con planillas reales. El ensayo solo sirvió para revisar la regla de decisión.
 
 Esta spec mantiene lo que diseñaron las pruebas: el trainer no toca la planilla, nadie toca el contenido, la rutina del día llega como imagen por WhatsApp y el segmento son trainers con alumnos que entrenan sin ellos. La historia "Avisar en vez de mandar algo equivocado" agrega que el trainer puede responder el aviso; eso corresponde a la versión `change` de la regla de T1 y no está cubierto por ninguna prueba.
+
+Métricas: `notas/ensayo/features/conversor-planillas/metrics.md`
 
 ## Supuestos
 

@@ -1,0 +1,17 @@
+user_id,email,fecha_exposicion,rol,cuenta_id,tamano_cuenta,pais,plataforma,plan,nivel
+u_1e59b4,julian.paz@rutinapp.com.ar,2026-12-07T11:07:00Z,trainer,cta_0001,20,AR,whatsapp_android,piloto_gratis,nivel_1
+u_579e4b,tomas.ibarra@rutinapp.com.ar,2026-12-07T11:15:00Z,trainer,cta_0002,20,AR,whatsapp_web,piloto_gratis,nivel_1
+u_5efec6,agustina.lell@rutinapp.com.ar,2026-12-07T11:33:00Z,trainer,cta_0001,10,AR,whatsapp_web,piloto_gratis,nivel_1
+u_355097,valeria.sanz@rutinapp.com.ar,2026-12-07T11:38:00Z,trainer,cta_0002,10,AR,whatsapp_android,piloto_gratis,nivel_1
+u_2e6ff5,carolinaferr68@example.com,2026-12-07T13:12:00Z,trainer,cta_7733,16,AR,whatsapp_android,piloto_gratis,nivel_1
+u_811e9d,marcelo.quiroga@example.com,2026-12-07T14:40:00Z,trainer,cta_8690,38,AR,whatsapp_web,piloto_gratis,nivel_1
+u_33584e,pablo.ledesma@example.com,2026-12-07T15:50:00Z,trainer,cta_7462,70,AR,whatsapp_android,piloto_gratis,nivel_1
+u_54e568,ignacio.fuentes@example.com,2026-12-07T16:10:00Z,trainer,cta_2058,18,CL,whatsapp_ios,piloto_gratis,nivel_0
+u_ff2846,gimnasio.nucleo@example.com,2026-12-07T17:30:00Z,gimnasio,cta_8093,140,AR,whatsapp_web,piloto_gratis,nivel_1
+u_6b5289,florencia.manzur@example.com,2026-12-07T19:45:00Z,nutricionista,cta_1717,25,AR,whatsapp_android,piloto_gratis,nivel_1
+u_6dc22d,camila.rossi@example.com,2026-12-07T21:02:00Z,alumno,cta_6436,1,AR,whatsapp_android,free,nivel_1
+u_a1dd4b,sofiaarri78@example.com,2026-12-08T12:30:00Z,trainer,cta_5871,24,AR,whatsapp_ios,piloto_gratis,nivel_1
+u_75f66f,lorena.vidal@example.com,2026-12-08T14:15:00Z,trainer,cta_9181,7,AR,whatsapp_ios,piloto_gratis,nivel_1
+u_44ef6d,natalia.gomez@example.com,2026-12-08T18:05:00Z,trainer,cta_6785,30,AR,whatsapp_android,piloto_gratis,nivel_1
+u_efe307,martin.cabrera@example.com,2026-12-08T19:00:00Z,trainer,cta_8728,20,UY,whatsapp_android,piloto_gratis,nivel_1
+u_133e76,diego.albornoz@example.com,2026-12-10T20:20:00Z,trainer,cta_8953,12,AR,whatsapp_android,piloto_gratis,nivel_1
