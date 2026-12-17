@@ -81,6 +81,7 @@ Ninguna se lee en el Nivel 1: el plan ofrece el pago (T3) al terminar el Nivel 2
 - **Avanzar — al menos 4 de 5 trainers marcan "la mandaría así" 8 o más de cada 10 rutinas del día:** lo lee `activation`, condición (1), meta 4 de 5.
 - **Avanzar — ningún dato equivocado sin aviso:** lo lee `activation`, condición (2) (`error_reportado` con `tuvo_aviso` = no).
 - **Frenar — 2 o más trainers encuentran un dato equivocado sin aviso:** alarma de `activation`. Se cuenta aparte y frena aunque `activation` llegue a la meta.
+- **Mantener — 1 solo trainer encuentra un dato equivocado sin aviso:** lo lee la misma alarma de `activation` (`error_reportado` con `tuvo_aviso` = no, contado por trainer). No avanza ni frena: el nivel sigue solo para el trainer una semana más mientras se corrige el fallo.
 - **Frenar — la mayoría tiene que cambiar su planilla:** lo lee `activation`, condición (3) (`planilla_cambio_estructura` confirmado con el trainer). Frena con 3 o más de 5.
 - **Condición previa (T1 con 10 planillas reales):** ninguna métrica la lee. Es una prueba aparte que habilita el nivel.
 - **Decisión pendiente si T1 da `change` (5 a 7 de 10):** el plan abre el Nivel 1 "con los avisos como parte central" pero no cambia el criterio de avance. Con las rutinas con aviso contadas como no aprobadas, 8 de 10 queda casi inalcanzable. Antes de abrir, hay que decidir si las rutinas con aviso que el trainer responde cuentan como aprobadas. Si cambia, se registra en `docs/product/corrections.md`.
